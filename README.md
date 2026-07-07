@@ -70,8 +70,8 @@
 
 ```bash
 # 1. 克隆仓库
-git clone https://github.com/your-username/DocChecker.git
-cd DocChecker
+git clone https://github.com/taotaohero2025/aidocchecker.git
+cd aidocchecker
 
 # 2. 安装依赖
 pip install -r requirements.txt
