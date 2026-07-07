@@ -1,4 +1,4 @@
-# 📋 文档智能检查系统 (DocChecker)
+# 📋 文档智能检查系统 (AiDocChecker)
 
 [![Python](https://img.shields.io/badge/Python-3.8+-blue.svg)](https://www.python.org/)
 [![PyQt5](https://img.shields.io/badge/GUI-PyQt5-green.svg)](https://www.riverbankcomputing.com/software/pyqt/)
@@ -204,7 +204,7 @@ python build.py
 ## 💬 联系方式
 
 如有问题或建议，请通过 GitHub Issues 联系。
-
+或者 添加微信 lygtaojia
 ---
 
-*Made with ❤️ by DocChecker Team*
+*Made with ❤️ by Hechuang Team*
